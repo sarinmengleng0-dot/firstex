@@ -1,0 +1,22 @@
+
+
+body {
+    font-family: "Kantumruy Pro", sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #0ea5e9);
+    min-height: 100vh;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Hanuman:wght@100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Koulen&family=Noto+Sans+Khmer:wght@100..900&display=swap');
+
+.kantumruy-pro {
+    font-family: "Kantumruy Pro", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.card {
+    border-radius: 20px;
+    overflow: hidden;
+}
